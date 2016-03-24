@@ -1,1 +1,11 @@
 Here are a list of pages that you will find useful as you work through the lab guide. Bookmark these for quick access to various administration consoles, popular publish side pages and other resources.
+
+### Published Site
+http://localhost:4503/content/sites/communities/en.html - published community site
+http://localhost:4503/content/sites/communities/en/signin.html - community site login page
+http://localhost:4503/content/sites/communities/en/forum.html - forum page
+### Administration Console
+http://localhost:4502/communities/sites.html - community sites listing page
+http://localhost:4502/communities/sites.html/content/sites/communities - demo community site
+http://localhost:4502/crx/de/ - CRX DE - repository editor
+
