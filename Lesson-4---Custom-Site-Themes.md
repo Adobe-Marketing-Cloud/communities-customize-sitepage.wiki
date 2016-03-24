@@ -1,0 +1,1 @@
+In Lesson 4, you will be customizing your community site to fit your brand's style guide and user experience requirements. We have put together some sample themes that you can easily download and use. You can always work with your designer to create more specific and tailor made themes for your production use cases.
