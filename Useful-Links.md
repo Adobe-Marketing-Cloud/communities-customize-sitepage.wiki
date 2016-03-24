@@ -2,8 +2,11 @@ Here are a list of pages that you will find useful as you work through the lab g
 
 ### Published Site
 [http://localhost:4503/content/sites/communities/en.html](http://localhost:4503/content/sites/communities/en.html) - published community site
+
 [http://localhost:4503/content/sites/communities/en/signin.html](http://localhost:4503/content/sites/communities/en/signin.html) - community site login page
+
 [http://localhost:4503/content/sites/communities/en/forum.html](http://localhost:4503/content/sites/communities/en/forum.html) - forum page
+
 ### Administration Console
 [http://localhost:4502/communities/sites.html](http://localhost:4502/communities/sites.html) - community sites listing page
 
