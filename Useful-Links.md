@@ -1,0 +1,1 @@
+Here are a list of pages that you will find useful as you work through the lab guide. Bookmark these for quick access to various administration consoles, popular publish side pages and other resources.
