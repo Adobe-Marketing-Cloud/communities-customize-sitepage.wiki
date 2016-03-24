@@ -22,3 +22,4 @@ Here are a list of pages that you will find useful as you work through the lab g
 
 [http://localhost:4502/editor.html/content/sites/communities/en/trending.html](http://localhost:4502/editor.html/content/sites/communities/en/trending.html) - trending page (authoring mode)
 
+[http://localhost:4502/communities/reports/views](http://localhost:4502/communities/reports/views) - Analytics views report
