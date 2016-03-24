@@ -1,0 +1,1 @@
+As you work through the lab guide, you will have a need to switch users and login as various users on author and publish. Here is a handy list of users and their passwords. Note: these are valid only for OOTB users who have not been altered.
