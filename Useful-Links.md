@@ -6,6 +6,8 @@ Here are a list of pages that you will find useful as you work through the lab g
 [http://localhost:4503/content/sites/communities/en/forum.html](http://localhost:4503/content/sites/communities/en/forum.html) - forum page
 ### Administration Console
 [http://localhost:4502/communities/sites.html](http://localhost:4502/communities/sites.html) - community sites listing page
+
 [http://localhost:4502/communities/sites.html/content/sites/communities](http://localhost:4502/communities/sites.html/content/sites/communities) - demo community site
+
 [http://localhost:4502/crx/de/](http://localhost:4502/crx/de/) - CRX DE - repository editor
 
