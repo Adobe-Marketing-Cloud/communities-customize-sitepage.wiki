@@ -14,5 +14,5 @@ Here are a list of pages that you will find useful as you work through the lab g
 
 [http://localhost:4502/crx/de/](http://localhost:4502/crx/de/) - CRX DE - repository editor
 
-[http://localhost:4502/libs/cq/core/content/tools/cloudservices.html] - Cloud services (for connecting to Analytics)
+[http://localhost:4502/libs/cq/core/content/tools/cloudservices.html](http://localhost:4502/libs/cq/core/content/tools/cloudservices.html) - Cloud services (for connecting to Analytics)
 
